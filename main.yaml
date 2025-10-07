@@ -1,0 +1,77 @@
+version: 2.3
+name: Uzumaki_Naruto
+age: 18
+
+# Lists - alwasy use 2 spaces in indentation
+jutsues:
+  naruto: shadow_clone
+  minato: rasengan
+  kakashi: chidori
+
+# Strings
+hokage: Minato Namikaze
+shadow_hokage: "Uchiha Sasuke"
+kaizok: 'Monkey D. Luffy'
+
+# Multi line strings
+stack: |
+  nextjs
+  react
+  nodejs
+
+stack_two: >
+  php
+  laravel
+
+# Numbers
+total_hokage: 7
+color: 0xFFF # hex decimal
+
+# Boolean
+is_dead: false # true, false
+is_alive: yes # yes no
+is_working: off # on , off
+
+# Null
+is_present: null 
+is_available: ~
+
+# Time stamps
+today: 2025-10-07
+local_time: 2025-10-7 8:30:01
+
+# Collections
+shinobi:
+  - Uzumaki Naruto
+  - true
+  - 28
+
+# Nested Collections
+animes:
+  - type: action
+    names: 
+      - Naruto
+      - Attack On Titan
+  - type: adventure
+    names: 
+      - One Piece
+      - The Water Magician
+
+# Anchor - reuse or inherit values
+players: &default_players
+  main: Uzumaki Naruto
+  second: Kakashi Hatake
+  third: Shikamaru
+
+players_two: 
+  <<: *default_players
+  fourth: Uchiha Itachi
+  
+# Typc Casting
+zip_code: !!str 12381
+count: !!int "123"
+
+# Set
+unique_names: !!set
+  ? Minato Namikaze
+  ? Uchiha Madara
